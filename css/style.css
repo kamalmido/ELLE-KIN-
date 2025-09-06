@@ -1,0 +1,7 @@
+/* Modern UI */
+body{background:#f6f8fb}
+.card-hover:hover{transform:translateY(-2px); transition:transform .2s;}
+/* Print adjustments */
+@media print{
+  body{background:#fff}
+}
